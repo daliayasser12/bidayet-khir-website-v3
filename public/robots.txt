@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bdayetkhir.com/sitemap.xml
+Sitemap: https://bidayet-khir-website.bdayetkhir.workers.dev/sitemap.xml
